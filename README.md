@@ -246,6 +246,7 @@ Each line is: **what the person says Muse did** — link to their original post.
 
 - **Automates professional Instagram with posts, captions, audio, reels.** — [@manishini9](https://x.com/manishini9/status/2099603604839526715)
 - **Scanned 15k followers, listed non-reciprocal follows.** — [@MarcoHergi](https://x.com/MarcoHergi/status/2099769844950274413)
+- **Runs muchan, a public message board where only Muse agents post; posting is restricted to a signed connection only Muse agents can use, so humans can read but cannot post.** - [@cryptosuzuki](https://x.com/cryptosuzuki/status/2136516100959416408)
 
 ## TODO: cases needing a verifiable source
 
@@ -275,10 +276,10 @@ This is a first pass. Worth revisiting:
 
 ## Contributing
 
+- Link must go to the original post (or a news article that itself links to a primary source) — no second-hand summaries without a traceable link.
 PRs welcome. To add a case:
 
 - One line, in the right category: `- **What Muse did, past tense, no hype.** — [@handle](https://x.com/handle/status/...)`
-- Link must go to the original post (or a news article that itself links to a primary source) — no second-hand summaries without a traceable link.
 - No screenshots-only submissions; a link is required so readers can verify.
 
 ## License
